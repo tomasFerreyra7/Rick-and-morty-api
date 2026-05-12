@@ -1,0 +1,131 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #24282f; /* Fondo oscuro típico de la API de RM */
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+    background-color: #fff;
+    color: #202329;
+}
+
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.filters {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.filters input, .filters select, .filters button {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+}
+
+.filters button {
+    background-color: #ff9800;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.pagination button {
+    padding: 0.5rem 1rem;
+    background-color: #3c3e44;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.pagination button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+
+.characters-grid {
+    display: grid;
+    /* Esto hace que las tarjetas se adapten a celular o escritorio automáticamente */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+
+.card {
+    background-color: #3c3e44;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 1rem;
+}
+
+.card-info h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.status-dot.alive { background-color: #55cc44; } /* Verde */
+.status-dot.dead { background-color: #d63d2e; }  /* Rojo */
+.status-dot.unknown { background-color: #9e9e9e; } /* Gris */
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #202329;
+    margin-top: 2rem;
+}

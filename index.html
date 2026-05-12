@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty api</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Explorador de Rick and Morty</h1>
+    </header>
+
+    <main>
+        <section class="filters">
+            <input type="text" id="searchInput" placeholder="Buscar por nombre...">
+            <select id="statusFilter">
+                <option value="">Cualquier estado</option>
+                <option value="alive">Vivo (Alive)</option>
+                <option value="dead">Muerto (Dead)</option>
+                <option value="unknown">Desconocido (Unknown)</option>
+            </select>
+            <button id="searchBtn">Buscar</button>
+        </section>
+
+        <section class="pagination">
+            <button id="prevBtn" disabled>Anterior</button>
+            <span id="pageInfo">Página 1 de ?</span>
+            <button id="nextBtn" disabled>Siguiente</button>
+        </section>
+
+
+        <section id="charactersContainer" class="characters-grid">
+            
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Trabajo Práctico - Consumo de API - Tomas Ferreyra</p>
+    </footer>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
